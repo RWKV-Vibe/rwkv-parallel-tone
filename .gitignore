@@ -1,1 +1,10 @@
+# 依赖
 node_modules
+.pnp
+.pnp.js
+
+# 构建输出
+dist/*
+build
+out
+*.tsbuildinfo
